@@ -1,9 +1,8 @@
-﻿namespace TravelAgency.Entities
+﻿namespace TravelAgency.Entities;
+
+public class Country
 {
-    public class Country
-    {
-        public int Id { get; set; }
-        public string CountryName { get; set; } = null!;
-        public ICollection<City>? Cities { get; set; }
-    }
+    public int Id { get; set; }
+    public string CountryName { get; set; } = null!;
+    public ICollection<City>? Cities { get; set; }
 }
